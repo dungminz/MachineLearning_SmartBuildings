@@ -1,0 +1,40 @@
+{
+  "id": "v02",
+  "source": "offline",
+  "scenario": "building_train_1/atlanta_2",
+  "steps": 8641,
+  "complete_episode": true,
+  "start_simulation_timestamp": "2023-03-05T06:00:00",
+  "last_simulation_timestamp": "2023-04-04T06:05:00",
+  "convection_seed": 3187,
+  "occupancy_seed": 3188,
+  "occupancy_normalization_constant": 125.0,
+  "reward_weights": [
+    0.6,
+    0.2,
+    0.2
+  ],
+  "simulator_git_head": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+  "controller": "versions.v02:Controller",
+  "controller_source_sha256": "924343f9e9f69c7bd1f5996fc876805c8993dec4e9b9a5a8da3dad21335e5845",
+  "controller_parameters": {},
+  "scenario_config_sha256": "702e6153c9d76cbd524143c6121ba2ef4837ea06518b20ff720dda675521c026",
+  "package_versions": {
+    "numpy": "2.0.2",
+    "numba": "0.60.0",
+    "pandas": "2.3.3",
+    "protobuf": "5.29.5"
+  },
+  "trace_file": "v02.csv.gz",
+  "total_reward": -22.350046930597273,
+  "mean_comfort_penalty_x1000": 0.04546118019309536,
+  "mean_energy_cost_penalty_x1000": 1.2018856699087548,
+  "mean_carbon_penalty_x1000": 1.339164772248191,
+  "mean_reward_x1000": -2.586511622566517,
+  "max_abs_step_reconciliation_error": 4.6566128730773926e-09,
+  "seconds": 354.3010823340155,
+  "method": "Cân bằng nhiệt",
+  "version": "v02",
+  "controller_source_url": "https://github.com/dungminz/MachineLearning_SmartBuildings",
+  "controller_reference": "versions/v02.py"
+}

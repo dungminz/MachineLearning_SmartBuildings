@@ -1,0 +1,4 @@
+id,source,scenario,steps,total_reward,mean_comfort_penalty_x1000,mean_energy_cost_penalty_x1000,mean_carbon_penalty_x1000,mean_reward_x1000,seconds,offline_mean_reward_x1000,offline_minus_kaggle_x1000
+v01,Kaggle gateway log,building_train_1/atlanta_2,8641,-23.68831436203618,,,,-2.741385761142944,843,-10.134029944928102,-7.392644183785158
+v03,Kaggle gateway log,building_train_1/atlanta_2,8641,-23.130008304105047,,,,-2.676774482595191,745,-2.612565567952354,0.06420891464283685
+v05,Kaggle gateway log,building_train_1/atlanta_2,8641,-22.370178100884914,,,,-2.5888413494832676,738,-2.607954252139876,-0.019112902656608366

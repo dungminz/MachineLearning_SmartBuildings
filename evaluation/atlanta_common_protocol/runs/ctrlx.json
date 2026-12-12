@@ -1,0 +1,40 @@
+{
+  "id": "ctrlx",
+  "source": "offline",
+  "scenario": "building_train_1/atlanta_2",
+  "steps": 8641,
+  "complete_episode": true,
+  "start_simulation_timestamp": "2023-03-05T06:00:00",
+  "last_simulation_timestamp": "2023-04-04T06:05:00",
+  "convection_seed": 3187,
+  "occupancy_seed": 3188,
+  "occupancy_normalization_constant": 125.0,
+  "reward_weights": [
+    0.6,
+    0.2,
+    0.2
+  ],
+  "simulator_git_head": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+  "controller": "policies.ctrl_x:CtrlX",
+  "controller_source_sha256": "732fa3bdb5e9fd6e32b52c257259bd3566a55b5bc6296011f33d4f8ad84bad77",
+  "controller_parameters": {},
+  "scenario_config_sha256": "702e6153c9d76cbd524143c6121ba2ef4837ea06518b20ff720dda675521c026",
+  "package_versions": {
+    "numpy": "2.0.2",
+    "numba": "0.60.0",
+    "pandas": "2.3.3",
+    "protobuf": "5.29.5"
+  },
+  "trace_file": "ctrlx.csv.gz",
+  "total_reward": -797.3020587520941,
+  "mean_comfort_penalty_x1000": 91.6275615293644,
+  "mean_energy_cost_penalty_x1000": 0.24267863244650448,
+  "mean_carbon_penalty_x1000": 0.39941130446753115,
+  "mean_reward_x1000": -92.26965151627059,
+  "max_abs_step_reconciliation_error": 5.960464477539063e-08,
+  "seconds": 401.493571291212,
+  "method": "Thích nghi theo lịch",
+  "version": "CtrlX",
+  "controller_source_url": "https://github.com/MorS1337/sb26-stop-heating/tree/197f2493f8dd8a78712036af203cf570d9fbb5c0",
+  "controller_reference": "policies/ctrl_x.py; default CtrlX (tank hold disabled)"
+}
