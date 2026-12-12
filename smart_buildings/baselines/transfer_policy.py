@@ -156,9 +156,11 @@ from typing import Any
 
 import numpy as np
 
+from smart_buildings.baselines.adaptive_hvac import Controller, sanitize_action
+
 
 class TransferPolicy:
-    """Returns the zero action every step. Replace ``get_action`` with control."""
+    """Causal Adaptive HVAC (v06) with occupancy release, water reset & sanitization."""
 
     name = "transfer"
 
@@ -167,37 +169,21 @@ class TransferPolicy:
         building_meta_data: Mapping[str, Any],
         action_spec: Any,
     ) -> None:
-        """Set up whatever your policy needs, once per building.
-
-        Args:
-            building_meta_data: Action indices, observation field names,
-                zone-to-AHU assignment, floor plan, comfort schedule and
-                normalisation constants for this building. Build any index
-                tables here, not in ``get_action`` -- this runs once, that runs
-                8640 times.
-            action_spec: The hybrid action spec for this building.
-        """
+        """Set up the v06 adaptive controller and action dimensions."""
         self.metadata = building_meta_data
         self.action_spec = action_spec
-        self.n_discrete = int(building_meta_data["n_discrete_action"])
         self.n_continuous = int(building_meta_data["n_continuous_action"])
+        self.n_discrete = int(building_meta_data["n_discrete_action"])
+        self._controller = Controller(building_meta_data, action_spec)
 
-        # Number of air handlers. Counted from the index table rather than from
-        # the action width, which also carries the water system and two entries
-        # per VAV box.
-        self.num_ahus = len(building_meta_data["temp_indices"])
+    def reset(self) -> None:
+        """Re-initialize controller state for a fresh episode."""
+        self._controller = Controller(self.metadata, self.action_spec)
 
     def get_action(self, obs: np.ndarray) -> dict[str, np.ndarray]:
-        """Return one action for the current observation.
-
-        Args:
-            obs: Flat observation vector for this building.
-
-        Returns:
-            ``{"continuous_action": float32 (3K+2+2V,),
-               "discrete_action": int32 (K+1,)}``
-        """
-        return {
-            "continuous_action": np.zeros(self.n_continuous, dtype=np.float32),
-            "discrete_action": np.zeros(self.n_discrete, dtype=np.int32),
-        }
+        """Return a validated hybrid action dict for the current observation."""
+        try:
+            action = self._controller.get_action(obs)
+            return sanitize_action(action, self.n_continuous, self.n_discrete, self.action_spec)
+        except Exception:
+            return sanitize_action({}, self.n_continuous, self.n_discrete, self.action_spec)
