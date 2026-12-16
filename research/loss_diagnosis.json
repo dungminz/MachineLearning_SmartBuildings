@@ -1,0 +1,477 @@
+[
+  {
+    "case": "building_train_1/atlanta_2",
+    "steps": 8640,
+    "reward": -90.49269572688127,
+    "loss": 90.49269572688127,
+    "elapsed_seconds": 525.9515192923136,
+    "zones": 39,
+    "ahus": 4,
+    "schedule": {
+      "morning_start_hour": 6,
+      "evening_start_hour": 19
+    },
+    "components": {
+      "comfort": 37.979196924702364,
+      "electric_cost": 18.275141186020143,
+      "gas_cost": 7.419369296088442,
+      "electric_carbon": 4.378983995966859,
+      "gas_carbon": 22.440004320626183,
+      "fan": 13.721116878128493,
+      "chiller": 8.63719905719482,
+      "pump": 0.2958092466636887,
+      "heat_pump": 0.0,
+      "gas_total": 29.859373616714645
+    },
+    "kwh": {
+      "fan": 2013.487959609985,
+      "chiller": 1252.1032879046766,
+      "pump": 43.912079093396805,
+      "heat_pump": 0.0,
+      "gas": 9251.31378273322
+    },
+    "windows": {
+      "off_hours": {
+        "steps": 5100.0,
+        "loss": 0.757178988558735,
+        "comfort": 0.0,
+        "electric": 0.12884521416889516,
+        "gas": 0.6283337790901565
+      },
+      "before_comfort": {
+        "steps": 264.0,
+        "loss": 8.22973579299287,
+        "comfort": 0.5103116579353809,
+        "electric": 1.0919057307556936,
+        "gas": 6.627518411653256
+      },
+      "work_occupied": {
+        "steps": 3255.0,
+        "loss": 81.39661086707702,
+        "comfort": 37.468885266766954,
+        "electric": 21.409338337335708,
+        "gas": 22.518387246451645
+      },
+      "work_empty": {
+        "steps": 21.0,
+        "loss": 0.10917007825264591,
+        "comfort": 0.0,
+        "electric": 0.024035899726697015,
+        "gas": 0.08513417951950475
+      }
+    },
+    "signals": {
+      "ahu_on_steps": 3417.0,
+      "ahu_on_units": 10024.0,
+      "pump_on_steps": 1995.0,
+      "valve_open_zone_steps": 34459.0,
+      "off_ahu_steps": 233.0,
+      "off_pump_steps": 233.0,
+      "cooling_and_valve_steps": 428.0,
+      "empty_work_ahu_steps": 16.0,
+      "empty_work_pump_steps": 6.0,
+      "cooling_and_gas_steps": 68.0,
+      "cooling_and_gas_chiller_kwh": 33.8234108168284,
+      "cooling_and_gas_gas_kwh": 70.9347725098928,
+      "cooling_and_gas_loss": 0.4600087184251742
+    },
+    "comfort": {
+      "occupant_steps": 128083.0,
+      "outside_occupant_steps": 25989.0,
+      "occupant_degree_steps": 11463.50552368164,
+      "worst_zones": [
+        {
+          "zone": "room_1",
+          "occupant_steps": 3574.0,
+          "occupant_degree_steps": 948.7221069335938,
+          "outside_occupant_steps": 1169.0,
+          "max_deviation_k": 2.14715576171875
+        },
+        {
+          "zone": "room_28",
+          "occupant_steps": 3609.0,
+          "occupant_degree_steps": 815.6353454589844,
+          "outside_occupant_steps": 1124.0,
+          "max_deviation_k": 3.75335693359375
+        },
+        {
+          "zone": "room_14",
+          "occupant_steps": 3314.0,
+          "occupant_degree_steps": 740.1755676269531,
+          "outside_occupant_steps": 1039.0,
+          "max_deviation_k": 1.738800048828125
+        },
+        {
+          "zone": "room_12",
+          "occupant_steps": 3081.0,
+          "occupant_degree_steps": 667.2210693359375,
+          "outside_occupant_steps": 896.0,
+          "max_deviation_k": 1.604705810546875
+        },
+        {
+          "zone": "room_25",
+          "occupant_steps": 3410.0,
+          "occupant_degree_steps": 588.0779418945312,
+          "outside_occupant_steps": 778.0,
+          "max_deviation_k": 3.266021728515625
+        }
+      ]
+    },
+    "max_step_reconstruction_error": 2.0400090394723236e-08
+  },
+  {
+    "case": "building_train_2/denver_8",
+    "steps": 8640,
+    "reward": -156.48164644114877,
+    "loss": 156.48164644114877,
+    "elapsed_seconds": 826.2743737911806,
+    "zones": 85,
+    "ahus": 9,
+    "schedule": {
+      "morning_start_hour": 6,
+      "evening_start_hour": 19
+    },
+    "components": {
+      "comfort": 54.79985258089822,
+      "electric_cost": 16.378539047058357,
+      "gas_cost": 21.35003995144458,
+      "electric_carbon": 3.9390041039399835,
+      "gas_carbon": 60.014210722145144,
+      "fan": 18.498074405062347,
+      "chiller": 1.0807617214729897,
+      "pump": 0.7387070244629877,
+      "heat_pump": 0.0,
+      "gas_total": 81.36425067358965
+    },
+    "kwh": {
+      "fan": 6307.701034536365,
+      "chiller": 355.5073573062945,
+      "pump": 253.92242021894197,
+      "heat_pump": 0.0,
+      "gas": 55437.2202388548
+    },
+    "windows": {
+      "off_hours": {
+        "steps": 5100.0,
+        "loss": 28.745051519708795,
+        "comfort": 0.0,
+        "electric": 4.914464389632655,
+        "gas": 23.830587105571976
+      },
+      "before_comfort": {
+        "steps": 264.0,
+        "loss": 20.340127943112748,
+        "comfort": 1.7778632014989852,
+        "electric": 2.4790667315731523,
+        "gas": 16.083197984055325
+      },
+      "work_occupied": {
+        "steps": 2945.0,
+        "loss": 103.25923067921394,
+        "comfort": 53.021989379399216,
+        "electric": 11.763188841969571,
+        "gas": 38.47405247171286
+      },
+      "work_empty": {
+        "steps": 331.0,
+        "loss": 4.137236299113283,
+        "comfort": 0.0,
+        "electric": 1.160823187822958,
+        "gas": 2.97641311224968
+      }
+    },
+    "signals": {
+      "ahu_on_steps": 6845.0,
+      "ahu_on_units": 46590.0,
+      "pump_on_steps": 6389.0,
+      "valve_open_zone_steps": 217725.0,
+      "off_ahu_steps": 3327.0,
+      "off_pump_steps": 3314.0,
+      "empty_work_ahu_steps": 329.0,
+      "empty_work_pump_steps": 265.0,
+      "cooling_and_gas_steps": 155.0,
+      "cooling_and_gas_chiller_kwh": 9.18755742748578,
+      "cooling_and_gas_gas_kwh": 628.9423700764971,
+      "cooling_and_gas_loss": 0.9297516834987085,
+      "cooling_and_valve_steps": 493.0
+    },
+    "comfort": {
+      "occupant_steps": 253479.0,
+      "outside_occupant_steps": 54601.0,
+      "occupant_degree_steps": 33183.784271240234,
+      "worst_zones": [
+        {
+          "zone": "room_84",
+          "occupant_steps": 2927.0,
+          "occupant_degree_steps": 3044.6551818847656,
+          "outside_occupant_steps": 2132.0,
+          "max_deviation_k": 6.46295166015625
+        },
+        {
+          "zone": "room_26",
+          "occupant_steps": 2512.0,
+          "occupant_degree_steps": 2553.4744567871094,
+          "outside_occupant_steps": 1832.0,
+          "max_deviation_k": 5.12359619140625
+        },
+        {
+          "zone": "room_49",
+          "occupant_steps": 3015.0,
+          "occupant_degree_steps": 2229.0535888671875,
+          "outside_occupant_steps": 2105.0,
+          "max_deviation_k": 5.05206298828125
+        },
+        {
+          "zone": "room_9",
+          "occupant_steps": 2776.0,
+          "occupant_degree_steps": 1799.1771850585938,
+          "outside_occupant_steps": 1875.0,
+          "max_deviation_k": 2.72161865234375
+        },
+        {
+          "zone": "room_1",
+          "occupant_steps": 2869.0,
+          "occupant_degree_steps": 1674.5078430175781,
+          "outside_occupant_steps": 1818.0,
+          "max_deviation_k": 4.5257568359375
+        }
+      ]
+    },
+    "max_step_reconstruction_error": 1.976175134643654e-08
+  },
+  {
+    "case": "building_train_8/fairbanks_8",
+    "steps": 8640,
+    "reward": -864.676911356175,
+    "loss": 864.676911356175,
+    "elapsed_seconds": 313.45565291680396,
+    "zones": 30,
+    "ahus": 3,
+    "schedule": {
+      "morning_start_hour": 6,
+      "evening_start_hour": 19
+    },
+    "components": {
+      "comfort": 256.99846179038263,
+      "electric_cost": 55.730723987707776,
+      "gas_cost": 136.20891008210714,
+      "electric_carbon": 13.220197970350908,
+      "gas_carbon": 402.51861740797494,
+      "fan": 64.34313942046941,
+      "chiller": 0.0,
+      "pump": 4.607782537588906,
+      "heat_pump": 0.0,
+      "gas_total": 538.7275274900836
+    },
+    "kwh": {
+      "fan": 7226.842366270682,
+      "chiller": 0.0,
+      "pump": 517.3615574786818,
+      "heat_pump": 0.0,
+      "gas": 124324.96699078349
+    },
+    "windows": {
+      "off_hours": {
+        "steps": 5100.0,
+        "loss": 251.08688957162667,
+        "comfort": 0.0,
+        "electric": 27.91484237887932,
+        "gas": 223.17204712679037
+      },
+      "before_comfort": {
+        "steps": 264.0,
+        "loss": 52.01725488901138,
+        "comfort": 3.5158630102872848,
+        "electric": 4.5663577602420995,
+        "gas": 43.93503415491873
+      },
+      "work_occupied": {
+        "steps": 3099.0,
+        "loss": 540.8822352997959,
+        "comfort": 253.48259878009532,
+        "electric": 34.3983809776511,
+        "gas": 253.0012554686243
+      },
+      "work_empty": {
+        "steps": 177.0,
+        "loss": 20.69053159574105,
+        "comfort": 0.0,
+        "electric": 2.071340841285929,
+        "gas": 18.61919073974798
+      }
+    },
+    "signals": {
+      "ahu_on_steps": 8153.0,
+      "ahu_on_units": 24045.0,
+      "pump_on_steps": 8153.0,
+      "valve_open_zone_steps": 207406.0,
+      "off_ahu_steps": 4630.0,
+      "off_pump_steps": 4630.0,
+      "empty_work_ahu_steps": 176.0,
+      "empty_work_pump_steps": 176.0
+    },
+    "comfort": {
+      "occupant_steps": 94668.0,
+      "outside_occupant_steps": 68664.0,
+      "occupant_degree_steps": 59958.90808105469,
+      "worst_zones": [
+        {
+          "zone": "room_27",
+          "occupant_steps": 3248.0,
+          "occupant_degree_steps": 6629.632385253906,
+          "outside_occupant_steps": 3248.0,
+          "max_deviation_k": 6.192840576171875
+        },
+        {
+          "zone": "room_12",
+          "occupant_steps": 3078.0,
+          "occupant_degree_steps": 5685.1683349609375,
+          "outside_occupant_steps": 3078.0,
+          "max_deviation_k": 6.546875
+        },
+        {
+          "zone": "room_21",
+          "occupant_steps": 3432.0,
+          "occupant_degree_steps": 5000.060241699219,
+          "outside_occupant_steps": 3432.0,
+          "max_deviation_k": 6.854400634765625
+        },
+        {
+          "zone": "room_1",
+          "occupant_steps": 3031.0,
+          "occupant_degree_steps": 4599.12890625,
+          "outside_occupant_steps": 3031.0,
+          "max_deviation_k": 6.519134521484375
+        },
+        {
+          "zone": "room_5",
+          "occupant_steps": 3451.0,
+          "occupant_degree_steps": 3701.0650329589844,
+          "outside_occupant_steps": 3434.0,
+          "max_deviation_k": 6.501007080078125
+        }
+      ]
+    },
+    "max_step_reconstruction_error": 3.910000423434923e-08
+  },
+  {
+    "case": "building_train_4/phoenix_8",
+    "steps": 8640,
+    "reward": -40.52544969342125,
+    "loss": 40.52544969342125,
+    "elapsed_seconds": 673.935808500275,
+    "zones": 54,
+    "ahus": 6,
+    "schedule": {
+      "morning_start_hour": 6,
+      "evening_start_hour": 19
+    },
+    "components": {
+      "comfort": 15.685073607682362,
+      "electric_cost": 12.199606297778141,
+      "gas_cost": 2.59731907581052,
+      "electric_carbon": 3.003895965713578,
+      "gas_carbon": 7.039554832400061,
+      "fan": 10.253875265707435,
+      "chiller": 4.861933233709058,
+      "pump": 0.0876937640751953,
+      "heat_pump": 0.0,
+      "gas_total": 9.63687390821058
+    },
+    "kwh": {
+      "fan": 2304.5092530333222,
+      "chiller": 1073.7482746667024,
+      "pump": 20.372839930638957,
+      "heat_pump": 0.0,
+      "gas": 4330.2594976898845
+    },
+    "windows": {
+      "off_hours": {
+        "steps": 5100.0,
+        "loss": 0.2665541059432144,
+        "comfort": 0.0,
+        "electric": 0.05409075850554482,
+        "gas": 0.2124633477023277
+      },
+      "before_comfort": {
+        "steps": 264.0,
+        "loss": 4.5922837743091804,
+        "comfort": 0.1117840602993965,
+        "electric": 0.7709138834955459,
+        "gas": 3.7095858359022507
+      },
+      "work_occupied": {
+        "steps": 3100.0,
+        "loss": 34.822300059808185,
+        "comfort": 15.573289547382965,
+        "electric": 13.597669432535865,
+        "gas": 5.651341158943174
+      },
+      "work_empty": {
+        "steps": 176.0,
+        "loss": 0.844311753360671,
+        "comfort": 0.0,
+        "electric": 0.7808281889547839,
+        "gas": 0.06348356566284138
+      }
+    },
+    "signals": {
+      "ahu_on_steps": 3800.0,
+      "ahu_on_units": 15457.0,
+      "pump_on_steps": 2798.0,
+      "valve_open_zone_steps": 28325.0,
+      "off_ahu_steps": 335.0,
+      "off_pump_steps": 321.0,
+      "cooling_and_gas_steps": 163.0,
+      "cooling_and_gas_chiller_kwh": 4.870726349194846,
+      "cooling_and_gas_gas_kwh": 354.1884630676907,
+      "cooling_and_gas_loss": 0.7947943755607234,
+      "cooling_and_valve_steps": 905.0,
+      "empty_work_ahu_steps": 175.0,
+      "empty_work_pump_steps": 97.0
+    },
+    "comfort": {
+      "occupant_steps": 85577.0,
+      "outside_occupant_steps": 11362.0,
+      "occupant_degree_steps": 3240.3987731933594,
+      "worst_zones": [
+        {
+          "zone": "room_23",
+          "occupant_steps": 1486.0,
+          "occupant_degree_steps": 419.7078552246094,
+          "outside_occupant_steps": 646.0,
+          "max_deviation_k": 2.444000244140625
+        },
+        {
+          "zone": "room_5",
+          "occupant_steps": 1424.0,
+          "occupant_degree_steps": 201.181640625,
+          "outside_occupant_steps": 405.0,
+          "max_deviation_k": 1.870513916015625
+        },
+        {
+          "zone": "room_38",
+          "occupant_steps": 1639.0,
+          "occupant_degree_steps": 191.35989379882812,
+          "outside_occupant_steps": 504.0,
+          "max_deviation_k": 1.21954345703125
+        },
+        {
+          "zone": "room_18",
+          "occupant_steps": 1420.0,
+          "occupant_degree_steps": 190.85031127929688,
+          "outside_occupant_steps": 406.0,
+          "max_deviation_k": 1.824615478515625
+        },
+        {
+          "zone": "room_9",
+          "occupant_steps": 1833.0,
+          "occupant_degree_steps": 187.4825439453125,
+          "outside_occupant_steps": 619.0,
+          "max_deviation_k": 0.6943359375
+        }
+      ]
+    },
+    "max_step_reconstruction_error": 7.819955377685872e-09
+  }
+]

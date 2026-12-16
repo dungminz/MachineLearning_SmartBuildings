@@ -1,0 +1,40 @@
+{
+  "id": "wu",
+  "source": "offline",
+  "scenario": "building_train_1/atlanta_2",
+  "steps": 8641,
+  "complete_episode": true,
+  "start_simulation_timestamp": "2023-03-05T06:00:00",
+  "last_simulation_timestamp": "2023-04-04T06:05:00",
+  "convection_seed": 3187,
+  "occupancy_seed": 3188,
+  "occupancy_normalization_constant": 125.0,
+  "reward_weights": [
+    0.6,
+    0.2,
+    0.2
+  ],
+  "simulator_git_head": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+  "controller": "wu_atlanta:Wu",
+  "controller_source_sha256": "599d853c4ca5230ee93bb3d559ffd37b57877dca0f34856bfacb971bdba830e1",
+  "controller_parameters": {},
+  "scenario_config_sha256": "702e6153c9d76cbd524143c6121ba2ef4837ea06518b20ff720dda675521c026",
+  "package_versions": {
+    "numpy": "2.0.2",
+    "numba": "0.60.0",
+    "pandas": "2.3.3",
+    "protobuf": "5.29.5"
+  },
+  "trace_file": "wu.csv.gz",
+  "total_reward": -25.447765251119563,
+  "mean_comfort_penalty_x1000": 0.19794046115251585,
+  "mean_energy_cost_penalty_x1000": 1.3092215232363265,
+  "mean_carbon_penalty_x1000": 1.4378403637318495,
+  "mean_reward_x1000": -2.945002343608328,
+  "max_abs_step_reconciliation_error": 6.891787057705656e-09,
+  "seconds": 566.7760296249762,
+  "method": "Thích nghi theo lịch",
+  "version": "Wu",
+  "controller_source_url": "https://www.kaggle.com/code/danielwuu/cpu-a-alpha075-control-20261022",
+  "controller_reference": "Kaggle notebook version 1; verified frozen policy, runtime and weights"
+}

@@ -1,0 +1,112 @@
+{
+  "scenario": "building_train_1/atlanta_2",
+  "steps_per_completed_episode": 8641,
+  "step_seconds": 300,
+  "warmup_steps_excluded": 0,
+  "convection_seed": 3187,
+  "occupancy_seed": 3188,
+  "occupancy_normalization_constant": 125.0,
+  "reward_weights": [
+    0.6,
+    0.2,
+    0.2
+  ],
+  "simulator_git_head": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+  "scenario_config_sha256": "702e6153c9d76cbd524143c6121ba2ef4837ea06518b20ff720dda675521c026",
+  "kaggle_log_reference": {
+    "source": "Nhật ký Kaggle gateway do người dùng cung cấp trong chat Thiết kế giao thức đánh giá chung.",
+    "thread_id": "01a26a00-0802-7880-8401-15d086be3c9f"
+  },
+  "controller_sources": {
+    "pid_water": [
+      "https://github.com/dungminz/MachineLearning_SmartBuildings",
+      "smart_buildings/baselines/pid_plus.py:PIDWaterResetPolicy (versions/v00.py)"
+    ],
+    "v01": [
+      "https://github.com/dungminz/MachineLearning_SmartBuildings",
+      "versions/v01.py"
+    ],
+    "v02": [
+      "https://github.com/dungminz/MachineLearning_SmartBuildings",
+      "versions/v02.py"
+    ],
+    "v03": [
+      "https://github.com/dungminz/MachineLearning_SmartBuildings",
+      "versions/v03.py"
+    ],
+    "v04": [
+      "https://github.com/dungminz/MachineLearning_SmartBuildings",
+      "versions/v04.py"
+    ],
+    "v05": [
+      "https://github.com/dungminz/MachineLearning_SmartBuildings",
+      "versions/v05.py"
+    ],
+    "wu": [
+      "https://www.kaggle.com/code/danielwuu/cpu-a-alpha075-control-20261022",
+      "Kaggle notebook version 1; verified frozen policy, runtime and weights"
+    ],
+    "ctrlw": [
+      "https://github.com/MorS1337/sb26-stop-heating/tree/197f2493f8dd8a78712036af203cf570d9fbb5c0",
+      "policies/ctrl_w.py and published CtrlW parameters"
+    ],
+    "ctrlw5": [
+      "https://github.com/MorS1337/sb26-stop-heating/tree/197f2493f8dd8a78712036af203cf570d9fbb5c0",
+      "policies/ctrl_w5.py and standby_minimum=278"
+    ],
+    "ctrlx": [
+      "https://github.com/MorS1337/sb26-stop-heating/tree/197f2493f8dd8a78712036af203cf570d9fbb5c0",
+      "policies/ctrl_x.py; default CtrlX (tank hold disabled)"
+    ],
+    "zonal_v15": [
+      "https://github.com/abdullahcengil/training-free-hvac-sb26/tree/8b0199b7d740f0bf8d9f96523c62676c12d8eef7",
+      "frozen/zonal_v14f.py + submission/V15_PARAMS.json"
+    ],
+    "zonal_v16": [
+      "https://github.com/abdullahcengil/training-free-hvac-sb26/tree/8b0199b7d740f0bf8d9f96523c62676c12d8eef7",
+      "frozen/zonal_v16f.py + submission/V16_PARAMS.json"
+    ]
+  },
+  "wu_frozen_source": "https://github.com/Danwuoo/neurips-2026-smart-buildings/tree/25e127e55658bccc792438d1e075c11246db57e9",
+  "controller_file_sha256": {
+    "group": {
+      "versions/v00.py": "f821a4cffdb899e36ecf86714903753ecbefc05887ccad0baf11078e360347b5",
+      "versions/v01.py": "f87fb0a7b3452cbcd8a88f517822e89370da95b2a273db2cb27210e6944a25c1",
+      "versions/v02.py": "924343f9e9f69c7bd1f5996fc876805c8993dec4e9b9a5a8da3dad21335e5845",
+      "versions/v03.py": "6aa6f1f1d50e8d98681366729f4d52c9f3988dd29c77abc78bf4608624c1fc5a",
+      "versions/v04.py": "0c415f65d113fb7cfaddda254e21d0469e8903f3cef88429f0564b1922e5359c",
+      "versions/v05.py": "d521e3ad5ac556e5fdcfe27a78d8e2dd4204bac11cf6a89887cb8fa96701b2e5",
+      "versions/_thermal.py": "8c8952279ba1d529f760e2d102e937998a919a1dd6e2586994e0910ebdf82477",
+      "versions/__init__.py": "ea250455886fb2dd2e0c9dcaeb05c3d6586b2d5a6ecfd96b4a4d9976c5f9ae8f"
+    },
+    "wu": {
+      "policy.py": "185eccbe60fdfc3728b03ecf834de9a2e58943d241d25ce16a1012a043bb33f6",
+      "wu_atlanta.py": "599d853c4ca5230ee93bb3d559ffd37b57877dca0f34856bfacb971bdba830e1",
+      "member_0.npz": "3a7338defdb6407e5050cf0226a43fb70f44f4e058459ea9f0cb3dc1088ac577",
+      "member_1.npz": "7cb7aa9d41f4681054b59eb2043e4147a5ce359cd4d051b6b43f1b3ab3aefddc",
+      "round2/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "round2/runtime.py": "00dab1428d296ac65cb8b9bbb16092a3c49482fc81cd2644f2fe17ac257b28c3"
+    },
+    "morev": {
+      "morev_atlanta.py": "ffe703c4196c474d9080538808c54bd61631c407b239f5b57794243665a6dfff",
+      "policies/__init__.py": "387be4421984be3d020e7bad6b815902334999189a432583b8168092e91ad62a",
+      "policies/ctrl_w.py": "6bfecc6d934e0c899b7a87cf414f7fe2a35cbf5204d82e5165265f943c58ed37",
+      "policies/ctrl_v1.py": "758577488330c4307f7a72b66cea08a4ed023db36880ea4a315405e77e20715f",
+      "policies/ctrl_w2.py": "496e6d72287af2f0f6ab2dcbd79c79fe754211fd5a2361321c77141bec86d5f6",
+      "policies/ctrl_w4.py": "eb8656bbd89427e70d905611c51aeeb94e2ac89d1acbb95ab5f7faebb4cad360",
+      "policies/ctrl_w5.py": "02816c3d1926896353215b1c7be83571401d6a1cbd67e75847159e2e1062e330",
+      "policies/ctrl_x.py": "732fa3bdb5e9fd6e32b52c257259bd3566a55b5bc6296011f33d4f8ad84bad77",
+      "policies/wu_core.py": "2d9847212986335571401dde00db42aeedc4bf964584d13ea0d504348255ed20",
+      "policies/wu_weights.py": "af676b5a7d7ae48dcccbeac6c7f734fdfc276c1fff05d782dbb4fc11761bd412"
+    },
+    "cengil": {
+      "frozen/zonal_v14f.py": "0a31d331ee3dd867b73577f1f8c0d4624725db847aa9ed80b3a416c186232b13",
+      "frozen/zonal_v16f.py": "af9c0d2bff35568b8b9f937ed5d49c63b821770e430086d2165bdb34acdb7b77",
+      "submission/V15_PARAMS.json": "14f45426fa110e3819753b0275520b6d846f7cffc7edefcd1ec0aaab46e3b7bf",
+      "submission/V16_PARAMS.json": "d24d7528bc849e690685b3707a99939c3fd0fdffe078839d8c3adc246ec1a8d1"
+    }
+  },
+  "completed_runs": 12,
+  "expected_runs": 12,
+  "missing_runs": []
+}
